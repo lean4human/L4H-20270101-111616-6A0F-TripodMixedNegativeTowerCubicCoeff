@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero pair contributes negative two, the first index one and second zero contributes negative one, and the two degree-three leading terms contribute one each.",
+      "clause": "mixed-negative-cubic",
+      "conclusion": "The cubic coefficient is negative one in both cases.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Both choices of the second side sign when mixed first side and tower signs are negative.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7b310da59214a7615da88613bf657ebbea6ff45f45b9cef33d1b15c03df71db4",
+  "repository": "lean4human/L4H-20270101-111616-6A0F-TripodMixedNegativeTowerCubicCoeff",
+  "reviewer_operation": "site-review-jUjxF5VRx6jE2ut5UGlQsZyyFi5OIif-Sj6S9-DraGQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns both choices of the second side sign when mixed first side and tower signs are negative. The cubic coefficient is negative one in both cases. The zero pair contributes negative two, the first index one and second zero contributes negative one, and the two degree-three leading terms contribute one each. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "123cff10df4810c1ea6268f22136228a60f0dbc9203f6493a7c7b6b1dc76262f",
+  "target_id": "proposition"
+}
