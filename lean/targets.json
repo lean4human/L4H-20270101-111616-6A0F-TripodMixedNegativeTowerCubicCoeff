@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A0F-TripodMixedNegativeTowerCubicCoeff",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5b4dc5fae762e542dfe03a94fa0c182420666828fd3bd8efa4e6d2d7591778e6",
+      "source": {
+        "revision": "a76c3fa55c00dea3e4e9b9a4bd484c93fe974bf2",
+        "path": "README.md",
+        "sha256": "123cff10df4810c1ea6268f22136228a60f0dbc9203f6493a7c7b6b1dc76262f",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 10, Theorem 3.5, cubic coefficient",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $b\\in\\{1,-1\\}$, the coefficient of $q^3$ in $W_{-1,b,-1}(q)$ equals minus one.",
+          "title": "The cubic coefficient with a negative mixed-center first branch and tower",
+          "value": "Verify the full formula or coefficient assertion supplied by the authors for this signed family."
+        },
+        "zh": {
+          "statement": "对所有 $b\\in\\{1,-1\\}$，$W_{-1,b,-1}(q)$ 的三次系数为负一。",
+          "title": "混合中心第一分支和塔均为负号时的三次系数",
+          "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
+        }
+      }
+    }
+  }
 }
