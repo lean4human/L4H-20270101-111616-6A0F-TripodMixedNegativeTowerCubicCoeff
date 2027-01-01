@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5b4dc5fae762e542dfe03a94fa0c182420666828fd3bd8efa4e6d2d7591778e6",
-      "source": {
-        "revision": "a76c3fa55c00dea3e4e9b9a4bd484c93fe974bf2",
-        "path": "README.md",
-        "sha256": "123cff10df4810c1ea6268f22136228a60f0dbc9203f6493a7c7b6b1dc76262f",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 10, Theorem 3.5, cubic coefficient",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "For every $b\\in\\{1,-1\\}$, the coefficient of $q^3$ in $W_{-1,b,-1}(q)$ equals minus one.",
@@ -36,7 +23,44 @@
           "title": "混合中心第一分支和塔均为负号时的三次系数",
           "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Exactly the pairs with leading exponent at most three can affect the coefficient. In the order given by the authors the nonzero contributions are minus two, minus one, one and one.",
+        "correspondence": {
+          "conclusion": "For every $b\\in\\{1,-1\\}$, the coefficient of $q^3$ in $W_{-1,b,-1}(q)$ equals minus one.",
+          "correspondence": "Exactly the pairs with leading exponent at most three can affect the coefficient. In the order given by the authors the nonzero contributions are minus two, minus one, one and one.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-jUjxF5VRx6jE2ut5UGlQsZyyFi5OIif-Sj6S9-DraGQ",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "For every $b\\in\\{1,-1\\}$, the coefficient of $q^3$ in $W_{-1,b,-1}(q)$ equals minus one."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "47a66ce655979778ef215c4f6a9b43dfb79e1a3e4f61de3f7cbd7a95b466bf63",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7b310da59214a7615da88613bf657ebbea6ff45f45b9cef33d1b15c03df71db4"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-a76c3fa55c00dea3e4e9b9a4bd484c93fe974bf2",
+        "reviewer": "site-review-jUjxF5VRx6jE2ut5UGlQsZyyFi5OIif-Sj6S9-DraGQ",
+        "source_sha256": "123cff10df4810c1ea6268f22136228a60f0dbc9203f6493a7c7b6b1dc76262f",
+        "target_digest": "5b4dc5fae762e542dfe03a94fa0c182420666828fd3bd8efa4e6d2d7591778e6"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 10, Theorem 3.5, cubic coefficient",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "a76c3fa55c00dea3e4e9b9a4bd484c93fe974bf2",
+        "sha256": "123cff10df4810c1ea6268f22136228a60f0dbc9203f6493a7c7b6b1dc76262f"
+      },
+      "state": "ready",
+      "target_digest": "5b4dc5fae762e542dfe03a94fa0c182420666828fd3bd8efa4e6d2d7591778e6"
     }
   }
 }
